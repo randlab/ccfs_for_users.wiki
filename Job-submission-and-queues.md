@@ -5,23 +5,7 @@ Slurm documentation : [web site](https://slurm.schedmd.com/documentation.html)
 Get the status of the machines and the slurm partitions:
 
 ```shell
-user@master:~$ sinfo
-PARTITION  AVAIL  TIMELIMIT  NODES  STATE NODELIST
-nodes*        up 31-00:00:0     11   idle node[01-07,09-12]
-nodes*        up 31-00:00:0      1   down node08
-nodesprio     up 31-00:00:0     11   idle node[01-07,09-12]
-nodesprio     up 31-00:00:0      1   down node08
-bigmem        up 31-00:00:0      2   idle node[01-02]
-bigmemprio    up 31-00:00:0      2   idle node[01-02]
-normal        up 31-00:00:0      7   idle node[03-07,09-10]
-normal        up 31-00:00:0      1   down node08
-normalprio    up 31-00:00:0      7   idle node[03-07,09-10]
-normalprio    up 31-00:00:0      1   down node08
-gpu           up 31-00:00:0      1   idle node11
-gpuprio       up 31-00:00:0      1   idle node11
-epyc          up 31-00:00:0      1   idle node12
-epycprio      up 31-00:00:0      1   idle node12
-
+ sinfo
 ```
 Shorter version of sinfo with formated output (alias)
 
