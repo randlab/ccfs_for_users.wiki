@@ -1,19 +1,28 @@
--[] bc http://ftp.gnu.org/gnu/bc 
--[] boost https://dl.bintray.com/boostorg 
--[ ] cmake https://github.com/Kitware/CMake 
--[ ] curl https://curl.haxx.se 
--[ ] gawk https://ftp.gnu.org/gnu/gawk 
--[ ] gdal http://download.osgeo.org/gdal 
--[ ] geos http://download.osgeo.org/geos 
--[ ] go https://go.dev 
--[ ] gsl https://mirror.ibcp.fr/pub/gnu/gsl 
--[ ] libxml2 https://download.gnome.org/sources/libxml2 
--[ ] netcdf-c https://github.com/Unidata/netcdf-c 
--[ ] ninja https://github.com/ninja-build/ninja 
--[ ] openssl https://github.com/openssl/openssl 
--[ ] parallel ftp://ftp.gnu.org/gnu/parallel 
--[ ] pigz https://zlib.net/pigz 
--[ ] proj http://download.osgeo.org/proj 
--[ ] sqlite https://github.com/sqlite/sqlite 
--[ ] tcltk https://www.tcl.tk/ 
--[ ] udunits https://github.com/Unidata/UDUNITS-2 
+
+# Requested by biology
+
+## Installed
+
+- [x] bc http://ftp.gnu.org/gnu/bc 
+- [x] cmake https://github.com/Kitware/CMake 
+- [x] curl https://curl.haxx.se 
+- [x] gawk https://ftp.gnu.org/gnu/gawk 
+- [x] go https://go.dev 
+- [x] openssl https://github.com/openssl/openssl 
+- [x] parallel ftp://ftp.gnu.org/gnu/parallel 
+
+
+## To be installed
+
+- [ ] boost https://dl.bintray.com/boostorg 
+- [ ] gdal http://download.osgeo.org/gdal 
+- [ ] geos http://download.osgeo.org/geos 
+- [ ] gsl https://mirror.ibcp.fr/pub/gnu/gsl 
+- [ ] libxml2 https://download.gnome.org/sources/libxml2 
+- [ ] netcdf-c https://github.com/Unidata/netcdf-c 
+- [ ] ninja https://github.com/ninja-build/ninja 
+- [ ] pigz https://zlib.net/pigz 
+- [ ] proj http://download.osgeo.org/proj 
+- [ ] sqlite https://github.com/sqlite/sqlite 
+- [ ] tcltk https://www.tcl.tk/ 
+- [ ] udunits https://github.com/Unidata/UDUNITS-2 
