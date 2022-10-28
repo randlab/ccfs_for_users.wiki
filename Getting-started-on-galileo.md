@@ -12,7 +12,7 @@ __TIP for first-time Linux users__: when typing your password on the cluster, yo
 
 ## File transfer and quota
 
-You have a quota of 200 GB in your home directory (/home/<username>). Home is on a fast SSD drive. If you need to store big files, you can use the directory /server/<username>, but do not run jobs from this directory.
+You have a quota of 500 GB in your home directory (/home/<username>). 
 
 To transfer files between the cluster and your local machine, we suggest:
 - `sshfs` for Linux/MacOS,
