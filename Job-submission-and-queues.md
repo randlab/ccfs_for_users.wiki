@@ -17,6 +17,16 @@ si
 
 ## Submit jobs
 
+You must create a slurm batch file to submit a job to a queue.
+The directory `/software/doc/jobfiles` contains examples of batch files to submit different types of jobs such as job arrays, or mpi jobs, etc. You can copy one of these templates and adapt it to your problem to create the batch file.
+
+One you have such a `batch` file you can submit it to slurm:
+
+```shell
+ sbatch bash
+```
+
+
 Submit an interactive job (-t 1-0 means 1 day maximum):
 
 ```shell
