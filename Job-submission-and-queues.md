@@ -23,21 +23,19 @@ The directory `/software/doc/jobfiles` contains examples of batch files to submi
 One you have such a `batch` file you can submit it to slurm:
 
 ```shell
- sbatch bash
+ sbatch batchfile
 ```
 
-
-Submit an interactive job (-t 1-0 means 1 day maximum):
+Submit an interactive job (-t 1-0 means 1 day maximum), bash means that we want to have a bash interactive shell:
 
 ```shell
  srun -N 1 --exclusive -t 1-0 --pty bash
 ```
 
-Submit an interactive job (use all avaiable memory):
+Submit an interactive job (use all available memory):
 ```shell
  srun -N 1 --exclusive -t 1-0 --pty --mem=0 bash
 ```
-
 
 ## List jobs in the queues
 
