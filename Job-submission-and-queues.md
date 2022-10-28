@@ -1,13 +1,16 @@
-Information about the queues and nodes
+## General documentation
 
-General documentation Slurm
-[web site](https://slurm.schedmd.com/documentation.html)
+Slurm documentation : [web site](https://slurm.schedmd.com/documentation.html)
 
-Basic command to check status (alias)
+Get the status of the machines and slurm :
+
+```shell
+> sinfo
+```
+Shorter version of sinfo with formated output (alias)
 
 ```shell
 > si
-> sq
 ```
 
 Interroger l'état de slurm et des machines:
@@ -15,6 +18,12 @@ Interroger l'état de slurm et des machines:
 
     sinfo
 
+
+
+```shell
+> si
+> sq
+```
 Voici la commande pour changer l'état d'un nœud: 
 
     scontrol update nodename=node01 state=resume
