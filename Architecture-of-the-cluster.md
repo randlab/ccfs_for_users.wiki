@@ -2,7 +2,8 @@
 
 The cluster is currently composed of the following nodes, numbered from node01 to node12.
 
-- `master` node, which runs the queue system (SLURM) and home server,
+- `master` node : which runs the queue system (SLURM) and home server
+- `server` node : an old disk server used to store temporary files
 - `node01-02` : 2x32 CPUs + 1 Tb RAM
 - `node03-10` : 2x32 CPUs each + 256 Gb RAM
 - `node11` : 2x22 CPUs + 4 GPUs + 384 Gb RAM
