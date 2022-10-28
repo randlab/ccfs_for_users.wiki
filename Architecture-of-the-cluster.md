@@ -1,7 +1,4 @@
-
-Welcome to **galileo**, the linux cluster of the CCFS.
-
-## Structure of the cluster
+## Architecture of the cluster
 
 The cluster is currently composed of the following nodes, numbered from node01 to node12.
 
