@@ -2,12 +2,10 @@
 
 Slurm documentation : [web site](https://slurm.schedmd.com/documentation.html)
 
-Get the status of the machines and slurm :
+Get the status of the machines and the slurm partitions:
 
 ```shell
-> sinfo
-
-gehrenard@master:~$ sinfo
+user@master:~$ sinfo
 PARTITION  AVAIL  TIMELIMIT  NODES  STATE NODELIST
 nodes*        up 31-00:00:0     11   idle node[01-07,09-12]
 nodes*        up 31-00:00:0      1   down node08
