@@ -1,0 +1,3 @@
+**galileo** is the linux cluster of the CCFS.
+
+It contains 12 computing nodes and one master node. The nodes are numbered from node01 to node12.
