@@ -54,6 +54,14 @@ There is an alias with a more detailed version of the output
 
 To show details of a job in the queue:
 ```shell
-    scontrol show job <jobid>
+ scontrol show job <jobid>
 ```
 where `<jobid>` is the job id (shown by `squeue`).
+
+## Cancel a job
+
+To cancel a job and remove it from the queue:
+```shell
+ scancel <jobid>
+```
+Note that you must be the owner of the job.
