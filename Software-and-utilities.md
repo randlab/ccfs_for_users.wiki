@@ -31,5 +31,4 @@
 # Anaconda environments
 
 Anaconda is already installed on CCFS and can be imported as a module by typing the following command : 
-
 ``loadconda``
