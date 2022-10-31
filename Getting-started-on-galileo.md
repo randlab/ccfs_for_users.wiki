@@ -19,7 +19,7 @@ To transfer files between the cluster and your local machine, we suggest:
 
 ## R
 
-If you use R, consider using Rstudio which is available under the address: `http://galileo.unine.ch:8787/`. Use your CCFS (galileo) credentials to sign in. The backend is running on the `epyc-node`, and, consequenntly, Rstudio has access to your galileo home. Rstudio serves for interactive computing. Intensive jobs (multiple CPU over multiple hours) should be submitted via SLURM instead.
+If you use R, consider using Rstudio which is available under the address: `http://galileo.unine.ch:8787/`. Use your CCFS (galileo) credentials to sign in. The backend is running on the `epyc-node`, and, consequently, Rstudio has access to your galileo home. Rstudio serves for interactive computing. Intensive jobs (multiple CPU over multiple hours) should be submitted via SLURM instead.
 
 Happy computing,
 Your galileo admin
