@@ -52,6 +52,8 @@ There is an alias with a more detailed version of the output
 
 ## Check job parameters
 
+To show details of a job in the queue:
 ```shell
-    scontrol show job 215602
+    scontrol show job <jobid>
 ```
+where `<jobid>` is the job id (shown by `squeue`).
