@@ -26,3 +26,6 @@
 - [ ] sqlite https://github.com/sqlite/sqlite 
 - [ ] tcltk https://www.tcl.tk/ 
 - [ ] udunits https://github.com/Unidata/UDUNITS-2 
+
+
+# Anaconda environments
