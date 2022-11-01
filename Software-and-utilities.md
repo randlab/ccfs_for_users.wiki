@@ -28,6 +28,11 @@
 - [ ] udunits https://github.com/Unidata/UDUNITS-2 
 
 
+# modules
+Galileo supports the use of environment modules that facilitates the modification of the user environment.
+To activate them it is neccessary to enter the command ``loadmodules`` and also to add the path where are the modules at your environment to MODULEPATH.
+Generally, the modules will be installed in the ``/cluster/software/bioinformatics/modulefiles`` path or ``/cluster/software/bioinformatics/modulefiles`` path. E.g. ``MODULEPATH=/software/bioinformatic/modulefiles:$MODULEPATH``
+
 # Anaconda environments
 
 Anaconda is already installed on CCFS and can be imported by typing the following command : 
