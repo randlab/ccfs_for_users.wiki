@@ -35,7 +35,9 @@ Generally, the modules will be installed in the ``/cluster/software/bioinformati
 
 ``MODULEPATH=/software/bioinformatic/modulefiles:$MODULEPATH``
 
+
 Modules can then be imported with ``module load modulename``.
+
 Modules are deactived with ``module unload modulename``.
 
 # Anaconda environments
