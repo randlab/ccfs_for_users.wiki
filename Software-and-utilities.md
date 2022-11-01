@@ -36,7 +36,7 @@ Generally, the modules will be installed in the ``/cluster/software/bioinformati
 
 The syntax to use is (for bioinformatic modules):
 ``MODULEPATH=/software/bioinformatic/modulefiles:$MODULEPATH``
-You can add these command in your ~/.bashrc file to simplify your life.
+You can add these commands in your ~/.bashrc file to simplify your life.
 
 
 Modules can then be imported with ``module load modulename``.
