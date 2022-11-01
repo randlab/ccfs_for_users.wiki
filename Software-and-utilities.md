@@ -31,7 +31,12 @@
 # modules
 Galileo supports the use of environment modules that facilitates the modification of the user environment.
 To activate them it is neccessary to enter the command ``loadmodules`` and also to add the path where are the modules at your environment to MODULEPATH.
-Generally, the modules will be installed in the ``/cluster/software/bioinformatics/modulefiles`` path or ``/cluster/software/bioinformatics/modulefiles`` path. E.g. ``MODULEPATH=/software/bioinformatic/modulefiles:$MODULEPATH``
+Generally, the modules will be installed in the ``/cluster/software/bioinformatics/modulefiles`` or ``/cluster/software/hydrogeol/modulefiles``. 
+
+``MODULEPATH=/software/bioinformatic/modulefiles:$MODULEPATH``
+
+Modules can then be imported with ``module load modulename``.
+Modules are deactived with ``module unload modulename``.
 
 # Anaconda environments
 
