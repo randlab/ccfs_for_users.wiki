@@ -65,3 +65,53 @@ To cancel a job and remove it from the queue:
  scancel <jobid>
 ```
 Note that you must be the owner of the job.
+
+## Launching a Jupyter notebook
+
+To launch jupyter with slurm, it is necessary to connect via a double ssh tunnel using a port number (to define and unique to each user)
+here is an example of bash file that open a jupyter notebook session :
+
+``
+#!/bin/bash
+# Author : Julien Straubhaar, 2022
+#
+# Example to open a jupyter notebook instance via SLURM on a node of the cluster
+# ------------------------------------------------------------------------------
+#
+# Submit with: sbatch job.sh
+# When the job is running:
+#    - get the port number (<port_number>) for connection in the first line of
+#      the output file jupyter-notebook.out
+#    - connect to the master via a double SSH tunnel from your computer using
+#      the port number (from the previous point):
+#      ssh -L <port_number>:localhost:<port_number> <username>@galileo
+#    - open the output file jupyter-notebook.out and ctrl-click on the url to
+#      open it in a browser
+#
+# WARNING: when the the allocated time for the job is entirely consumed, the job
+# will be killed!
+#
+
+#-----------------------------------------------------------------------------
+#SBATCH --job-name=jupyter-notebook
+#SBATCH --output=%x.out             # %x : job-name (${SLURM_JOB_NAME})
+#SBATCH --time=2:00:00
+#
+# ... for example to use gpu...
+#SBATCH --partition=gpu              # partition "gpu" (-> node11)
+#SBATCH --gres=gpu:rtx2080Ti:1       # generic consumable resources: (gpu:<type>:number_of_gpu)
+#-----------------------------------------------------------------------------
+
+#Pick a predefined port
+port = 9876
+
+#Forward the picked port to the master
+ssh -N -f -R $port:localhost:$port master
+
+#Start the notebook
+echo "Connection via port: ${port}"
+jupyter notebook --no-browser --port $port
+
+``
+
+The only thing to do is to submit this batch with ``sbatch`` and after to open the ``.out`` file. You will find inside the url of the jupyter session to copy-paste in your browser.
