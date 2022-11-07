@@ -116,4 +116,4 @@ jupyter notebook --no-browser --port $port
 
 ```
 
-The only thing to do is to submit this batch with ``sbatch`` and after to open the ``.out`` file. You will find inside the url of the jupyter session to copy-paste in your browser.
+After that, the only thing to do is to submit this batch with ``sbatch`` and after to open the ``.out`` file. You will find inside the url of the jupyter session to copy-paste in your browser.
