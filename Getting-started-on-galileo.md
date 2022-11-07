@@ -5,7 +5,8 @@ __IMPORTANT__: Please change your password upon your first login using the comma
 ## Connection
 
 To connect to galileo, use ssh:
-- on Linux or MacOS, type in your command line: `ssh <your_username>@galileo.unine.ch` (substitute <username> with your login)
+- on Linux or MacOS, type in your command line: 
+`ssh <your_username>@galileo.unine.ch` (substitute <username> with your login)
 - on Windows, you need an application which allows creating ssh connections.
 
 __TIP for first-time Linux users__: when typing your password on the cluster, you will not see any characters appear (or placeholders, such as `*`). It is expected and common for all Linux systems! Just type your password as usual and press Enter.
