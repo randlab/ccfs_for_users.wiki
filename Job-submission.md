@@ -68,9 +68,11 @@ Note that you must be the owner of the job.
 
 ## Launching a Jupyter notebook
 
-To launch jupyter with slurm, it is necessary to connect via a double ssh tunnel using a port number (to define and unique to each user)
-here is an example of bash file that open a jupyter notebook session :
+To launch jupyter with slurm, it is necessary to connect via a double ssh tunnel using a port number (to define and unique to each user).
 
+First of all, log in with a double ssh tunnel with your defined ``port_number`` :
+``ssh -L port_number:localhost:port_number testuser@galileo.unine.ch``. 
+Once it is done, submit a job with ``sbatch`` with the following batch file :
 ```
 #!/bin/bash
 # Author : Julien Straubhaar, 2022
