@@ -71,7 +71,7 @@ Note that you must be the owner of the job.
 To launch jupyter with slurm, it is necessary to connect via a double ssh tunnel using a port number (to define and unique to each user)
 here is an example of bash file that open a jupyter notebook session :
 
-``
+```
 #!/bin/bash
 # Author : Julien Straubhaar, 2022
 #
@@ -112,6 +112,6 @@ ssh -N -f -R $port:localhost:$port master
 echo "Connection via port: ${port}"
 jupyter notebook --no-browser --port $port
 
-``
+```
 
 The only thing to do is to submit this batch with ``sbatch`` and after to open the ``.out`` file. You will find inside the url of the jupyter session to copy-paste in your browser.
