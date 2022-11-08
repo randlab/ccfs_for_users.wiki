@@ -1,4 +1,4 @@
-There are different versions of the MPI libraries installed on the cluster.
+There are different versions of the OpenMPI libraries installed on the cluster.
 
 To run or compile a code that needs MPI, you must select which version you want to use. This process is managed using the `spack` utility: https://spack.io/
 
