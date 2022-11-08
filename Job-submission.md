@@ -1,18 +1,55 @@
-## General documentation
+# Using SLURM
 
-Slurm documentation : [web site](https://slurm.schedmd.com/documentation.html)
+When sharing a cluster between several people, the risk of running jobs concurrently on the same
+node is high. As soon as multiple processes share the same CPU Core we lose performance
+because the CPU has to switch forth and back between the multiple processes. It is therefore much
+faster to run one process after the other.
+
+A job scheduling system takes care of that. It knows all the nodes and the available resources on
+the nodes and it keeps a list of pending jobs and their requirements. As soon as enough node
+resources (mainly CPU cores and memory) become available to launch one of the pending jobs the
+scheduler assigns the necessary nodes and their resources to the job and starts it.
+This system has another benefit: The user does not need to babysit his jobs. A user can simply
+schedule a bunch of jobs and the scheduler will make sure, that the jobs are run as soon and as
+efficiently as possible. So new jobs can be started overnight and during the weekend while nobody
+is working so that the users can collect their results on the next day in the office.
+
+On galileo, the job are scheduled using SLURM. You can find the full documentation on this [web site](https://slurm.schedmd.com/documentation.html).
+
+# Main commands
 
 ## Status of slurm
 
-Get the status of the machines and the slurm partitions:
+Get an overview of the available nodes and the status of the machines and the slurm partitions:
 
 ```shell
 sinfo
 ```
-A shorter version of with formatted output (alias)
+A shorter version with formatted output (alias)
 
 ```shell
 si
+```
+This command will show the computing nodes and the partitions. Partitions
+are like groups of nodes with a common property or a common setting in the job scheduler. A node
+can be a member of several partitions. We often use partitions to group nodes with the same
+hardware in a common group or to separate different generations of hardware in the same cluster.
+But partitons can also be used to assign different priorities to jobs in those partitions, so that jobs in
+a high-priority partition will be run before the jobs of a low-priority partition. The partition with a *
+behind its name is the default partition.
+
+
+## List jobs in the queues
+
+The slurm command to query the queue status is called squeue.
+
+```shell
+ squeue
+```
+There is an alias with a more detailed version of the output
+
+```shell
+ sq
 ```
 
 ## Submit jobs
@@ -23,8 +60,13 @@ The directory `/software/doc/jobfiles` contains examples of batch files to submi
 One you have such a `batch` file you can submit it to slurm:
 
 ```shell
- sbatch batchfile
+ sbatch batch file
 ```
+
+
+## Submit interactive jobs
+
+The HPC cluster is built to run batch job. This means that the program are normally executed completely without any user interaction. For debugging or testing purposes it can be however useful to run a job interactively so one can see if for instance, the environment of the job is as it is expected.
 
 Submit an interactive job (-t 1-0 means 1 day maximum), bash means that we want to have a bash interactive shell:
 
@@ -37,18 +79,6 @@ Submit an interactive job (use all available memory):
  srun -N 1 --exclusive -t 1-0 --pty --mem=0 bash
 ```
 
-## List jobs in the queues
-
-The standard command is
-
-```shell
- squeue
-```
-There is an alias with a more detailed version of the output
-
-```shell
- sq
-```
 
 ## Check job parameters
 
