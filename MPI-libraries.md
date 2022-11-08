@@ -1,23 +1,22 @@
 There are different versions of the MPI libraries installed on the cluster.
 
-To run or compile a code that needs MPI, the user must select which version to use.
+To run or compile a code that needs MPI, you must select which version you want to use. This process is managed using the `spack` utility: https://spack.io/
 
-This process is managed using the `spack` utility: https://spack.io/
-
-To use spack, the user must first load the spack tool.
+To use spack, you must first load the spack tool.
 ```shell
 loadspack
 ```
-It is then possible to list all the installed version of MPI using
+
+It is then possible to list all the installed versions of MPI using
 ```shell
 lsspack
 ```
 
-and then, load the version of MPI that the user needs
+and then, load the version of MPI that is needed
 ```shell
 spack load mpiversion
 ```
 
-Note that these commands must be included in the batch file from slurm to load properly MPI in batch.
+Note that these commands must be included in the batch file from `slurm` to load properly MPI before running your job.
 
 
