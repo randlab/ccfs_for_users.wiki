@@ -1,3 +1,10 @@
+# Change your password
+
+Type the command `passwd`. You will be asked once for your existing password and twice for the new one. There are some checks that you won't choose a too simple
+one.
+
+# File system 
+
 - `ls` shows you all files and directories in the current directory
 - `ls -l` shows additional information like size and last modification time
 - `cd <directory>` dive into the directory
